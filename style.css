@@ -221,23 +221,28 @@ nav.site a { margin-left: 22px; margin-right: 0; }
   .hero .status-pill { font-size: 0.76rem; padding: 7px 12px; }
 }
 
-/* --- Hero: binder in a green panel; green accents --- */
+/* --- Hero: app screenshots; green accents --- */
 .hero { padding-top: 8px; }
-.hero-grid { display: flex; align-items: stretch; gap: 40px; }
-.hero-text { flex: 1; min-width: 0; }
-.hero-art { flex: 0 0 212px; display: flex; align-items: center; justify-content: center; background: var(--green); border-radius: 14px; padding: 16px 18px; }
 .hero h1 { margin-bottom: 28px; }
 .hero .lede { max-width: none; margin: 0; }
 .hero .status-pill { margin-top: 24px; }
-.hero-art img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .status-pill { color: var(--green); border-color: var(--rust); background: transparent; }
 .status-pill::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-right: 9px; vertical-align: 1px; }
 .pillar { border-top: 3px solid var(--green); }
 .contact-box { border-left: 3px solid var(--green); }
-@media (max-width: 720px) {
-  .hero-grid { flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
-  .hero-art { flex-basis: auto; width: 210px; padding: 20px 18px; }
-  .hero-art img { height: auto; }
+.shots { display: flex; justify-content: center; align-items: flex-start; gap: 36px; margin-top: 32px; }
+.shots figure { margin: 0; }
+.shot-page { width: 380px; max-width: 58%; }
+.shot-phone { width: 250px; max-width: 38%; }
+.shots img { display: block; width: 100%; height: auto; background: #fff; }
+.shot-page img { border: 1px solid #d9d4c7; box-shadow: 0 8px 24px rgba(32, 32, 29, .10); }
+.shot-phone img { border: 3px solid var(--ink); border-radius: 28px; }
+.shots figcaption { margin-top: 10px; font-size: .88rem; color: #62615B; text-align: center; }
+.shots-note { margin: 12px 0 0; font-size: .8rem; color: #62615B; text-align: center; }
+@media (max-width: 620px) {
+  .shots { flex-direction: column; align-items: center; }
+  .shot-page { width: 100%; max-width: 100%; }
+  .shot-phone { width: 240px; max-width: 100%; }
 }
 .hero-points { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .hero-points li { margin: 0; display: flex; align-items: center; gap: 9px; font-weight: 500; font-size: 0.95rem; color: var(--ink); }
@@ -246,7 +251,7 @@ nav.site a { margin-left: 22px; margin-right: 0; }
   .hero-points { flex-direction: column; gap: 6px; margin-top: 24px; }
 }
 
-/* Header line-up (desktop/tablet): logo ends where the hero panel begins; nav spans the panel width */
+/* Header (desktop/tablet): logo and nav sizing */
 @media (min-width: 721px) {
   .wordmark img { width: 484px; margin-left: -12px; }
   nav.site { width: 212px; display: flex; justify-content: space-between; }
